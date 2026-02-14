@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.envelope-page,
+.letter-page,
+.gallery-page {
+    background: linear-gradient(to bottom, #d8f3ff, #bde0fe);
+    color: #1d3557;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Envelope */
+.envelope-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.envelope {
+    width: 250px;
+    height: 160px;
+    background: white;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.flap {
+    width: 0;
+    height: 0;
+    border-left: 125px solid transparent;
+    border-right: 125px solid transparent;
+    border-bottom: 80px solid #90e0ef;
+    position: absolute;
+    top: -80px;
+}
+
+.letter-text {
+    position: absolute;
+    width: 100%;
+    top: 60px;
+    font-weight: bold;
+}
+
+/* Message */
+button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Gallery */
+.gallery img {
+    width: 90%;
+    border-radius: 15px;
+    margin: 10px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Floating Hearts */
+.hearts::before {
+    content: "🤍 🩵 🤍 🩵 🤍";
+    position: fixed;
+    width: 100%;
+    top: 100%;
+    animation: floatHearts 10s linear infinite;
+    font-size: 24px;
+}
+
+@keyframes floatHearts {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120vh); }
+}
+
+/* Sparkles */
+.sparkles::after {
+    content: "✨ ✨ ✨ ✨";
+    position: fixed;
+    width: 100%;
+    top: 0;
+    animation: sparkle 3s infinite alternate;
+}
+
+@keyframes sparkle {
+    from { opacity: 0.2; }
+    to { opacity: 1; }
+}
